@@ -9,6 +9,13 @@
   See the numbers that matter, including your DPS, damage taken, and who the Boss is targeting.
 </p>
 
+> [!WARNING]
+> **Ecliptica Data Analyzer has reached end of life (EOL) and is no longer maintained.**
+> 
+> Fewer people play Ecliptica these days, and new variants like Charge Ahead, Blue and White Bowl, and Pig Slop keep popping up. This app was a labor of love, and I no longer have the time or money to keep up.
+>
+> You can still give the app a try. Some features may stop working over time, but you can still use the rest. Feel free to fork the project and keep it going.
+
 ## Download
 
 [Download the latest release](https://github.com/xn-sakina/ecliptica-data-analyzer/releases)
@@ -63,7 +70,7 @@ The interface is native, compact, and built to stay out of the way. It may not w
 
 ## Contributing
 
-The app is still growing and may have rough edges. Pull requests are welcome. See the [development guide](DEVELOPMENT.md) to get started.
+To build and run your own fork, see the [development guide](DEVELOPMENT.md).
 
 ## Disclaimer
 
